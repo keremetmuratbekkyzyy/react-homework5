@@ -1,0 +1,32 @@
+.panel {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.label {
+  display: block;
+  margin: 16px 0 6px;
+  font-weight: 550;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #788995;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.list {
+  display: grid;
+  gap: 6px;
+  margin: 16px 0;
+  padding-left: 22px;
+}
+
+.empty {
+  margin: 16px 0;
+  color: #445767;
+}
